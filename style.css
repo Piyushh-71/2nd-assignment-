@@ -1,0 +1,127 @@
+@font-face {
+  font-family: neue;
+  src: url(./Neue\ Regrade\ Bold.otf);
+}
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+  color: black;
+  font-family: neue;
+}
+.main {
+  height: 100%;
+  width: 100%;
+}
+.nav {
+  margin-top: 0px;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  transform: scale(1);
+}
+.nav > h3 {
+  color: rgb(184, 117, 66);
+  font-size: 30px;
+  font-weight: 600;
+}
+.nav h3:hover {
+  color: rgb(0, 0, 0);
+}
+.nav a:hover {
+  transform: scale(1.1);
+  color: rgb(182, 157, 111);
+}
+.center {
+  /* height: 30%; */
+  /* width: 20%; */
+  /* background-color: #782b2b; */
+  color: rgb(0, 0, 0);
+  position: absolute;
+  left: 30%;
+  text-transform: capitalize;
+  top: 32%;
+}
+.center > h5 {
+  font-size: 90px;
+  margin-left: 15px;
+}
+.center > h1 {
+  margin-top: -40px;
+  font-size: 200px;
+}
+.leftbtm {
+  position: absolute;
+  top: 68%;
+  width: 15%;
+  left: 2%;
+}
+.first {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.second {
+  font-size: 23px;
+  margin-top: 15px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+p {
+  font-size: 17px;
+}
+.btm {
+  width: 100%;
+
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  bottom: 3%;
+}
+.btm > a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 30px;
+}
+.img-1 {
+  height: 280px;
+  position: absolute;
+  top: 55%;
+  left: 38%;
+  /* object-fit: cover;
+  object-position: center; */
+}
+.img-2 {
+  height: 340px;
+  position: absolute;
+  top: 20%;
+  left: 77%;
+}
+.img-3 {
+  position: absolute;
+  height: 200px;
+  top: 25.5%;
+  left: 59%;
+}
+.img-4 {
+  position: absolute;
+  height: 240px;
+  top: 55%;
+  left: 53%;
+}
